@@ -1,0 +1,36 @@
+{
+  "request": {
+    "cents": 100,
+    "shares": [
+      {
+        "id": "a",
+        "weight": 1
+      },
+      {
+        "id": "b",
+        "weight": 1
+      },
+      {
+        "id": "c",
+        "weight": 1
+      }
+    ]
+  },
+  "result": {
+    "cents": 100,
+    "allocations": [
+      {
+        "id": "a",
+        "cents": 34
+      },
+      {
+        "id": "b",
+        "cents": 33
+      },
+      {
+        "id": "c",
+        "cents": 33
+      }
+    ]
+  }
+}
